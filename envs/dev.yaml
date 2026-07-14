@@ -1,0 +1,14 @@
+name: dev
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - nf-core
+  - sphinx
+  - myst-parser        
+  - nbsphinx           
+  - sphinx-book-theme  
+  - pandoc             
+  - interrogate        
+  - pre-commit
